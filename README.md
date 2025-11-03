@@ -1,4 +1,4 @@
-# 👁️‍🧠 Elderly Activity & Abnormal-Behavior Recognition Project
+# 🚶🏻 Elderly Activity & Abnormal-Behavior Recognition Project
 
 ## 📌 프로젝트 개요
 
